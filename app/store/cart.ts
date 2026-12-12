@@ -78,7 +78,7 @@ export const useCart = create<CartState>()(
 
       transportEur: () => (get().wantsTransport ? get().boxesNeeded() * SHIPPING_EUR_PER_BOX : 0),
 
-      totalEur: () => get().subtotalEur() + 20,
+      totalEur: () => get().subtotalEur() + SHIPPING_EUR_PER_BOX,
     }),
     { name: "tdl-cart-eur-gsheets-v1" }
   )

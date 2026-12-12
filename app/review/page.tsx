@@ -35,7 +35,7 @@ export default function ReviewPage() {
   const boxes = boxesNeeded();
   const liters = totalLiters();
 
-  const transport = 20;
+  const transport = SHIPPING_EUR_PER_BOX;
   const total = useMemo(() => subtotal + transport, [subtotal]);
 
   // ================= SUBMIT =================

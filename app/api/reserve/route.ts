@@ -56,7 +56,7 @@ function buildSummary(lines: CartLine[], wantsTransport: boolean) {
       ? Math.ceil(liters / BOX_CAPACITY_LITERS)
       : 0;
 
-  const transport = 20
+  const transport = SHIPPING_EUR_PER_BOX;
 
   const total = subtotal + transport;
 
