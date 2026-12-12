@@ -402,12 +402,6 @@ Inês
       <p style="margin:0 0 12px 0;">
         Relembra-te que este serviço é comunitário e pessoal e está em teste.
       </p>
-      <p style="margin:0 0 12px 0;">
-        Após realizarmos as compras, organizamos os teus produtos na(s) caixa(s) de envio e confirmamos o valor final do transporte.
-      </p>
-      <p style="margin:0 0 12px 0;">
-        Nessa altura, enviamos também foto para que possas visualizar o espaço ocupado.
-      </p>
       <p style="margin:0 0 16px 0;">
         O pagamento do transporte é feito apenas quando as encomendas chegarem a Copenhaga.
       </p>
