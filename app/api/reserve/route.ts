@@ -182,7 +182,7 @@ function toText(summary: ReturnType<typeof buildSummary>) {
 
   const transportText =
     summary.transport > 0
-      ? `\nTransporte: ${formatEur(summary.transport)} (20€ por caixa de 20L; caixas: ${summary.boxes}; litros: ${summary.liters.toFixed(1)}L)`
+      ? `\nTransporte: ${formatEur(summary.transport)} (${SHIPPING_EUR_PER_BOX}€ por caixa de ${BOX_CAPACITY_LITERS}L; caixas: ${summary.boxes}; litros: ${summary.liters.toFixed(1)}L)`
       : `\nTransporte: 0€ (Pick-up)`;
 
   return `${lines.join("\n")}\n\n - Produtos: ${formatEur(summary.subtotal)}${transportText}\nTOTAL ESTIMADO: ${formatEur(summary.total)}`;

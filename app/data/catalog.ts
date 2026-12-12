@@ -19,7 +19,7 @@ export type CatalogItem = {
 
 // Regras fixas (podes ajustar)
 export const BOX_CAPACITY_LITERS = 20;   // 20L por caixa
-export const SHIPPING_EUR_PER_BOX = 20;  // 20€ por caixa
+export const SHIPPING_EUR_PER_BOX = 25;  // 25€ por caixa
 
 export const formatEur = (value: number) =>
   new Intl.NumberFormat("pt-PT", { style: "currency", currency: "EUR" }).format(value);

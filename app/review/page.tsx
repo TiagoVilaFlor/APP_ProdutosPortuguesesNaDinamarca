@@ -211,7 +211,7 @@ export default function ReviewPage() {
                 </span>
               </div>
               <p className="mt-2 text-xs text-neutral-500">
-                O valor de transporte apresentado é <b>indicativo</b> e poderá ser ajustado conforme o volume final da tua encomenda (<u><i>para menos de 20€</i></u>).</p>
+                O valor de transporte apresentado é <b>indicativo</b> e poderá ser ajustado conforme o volume final da tua encomenda (<u><i>para menos de 25€</i></u>).</p>
 
               <div className="mt-3 border-t pt-3 flex justify-between">
                 <span className="font-semibold">

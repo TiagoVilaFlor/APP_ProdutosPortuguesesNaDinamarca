@@ -27,7 +27,7 @@ O teu feedback ajuda-nos a melhorar este projeto e preparar futuras entregas.
         <div className="font-semibold">Como calculamos o custo</div>
         <ol className="mt-2 list-decimal pl-5 space-y-1">
           <li>Preço dos produtos selecionados</li>
-          <li>Transporte base: 20€ máximo por caixa de 32 l/cm3 (35*28*33cm) (partilhada com outros clientes sempre que possível para reduzir custos, o que vos pode ficar a <u>menos de 20€ de transporte</u>)</li>
+          <li>Transporte base: 25€ máximo por caixa de 32 l/cm3 (35*28*33cm) (partilhada com outros clientes sempre que possível para reduzir custos, o que vos pode ficar a <u>menos de 25€ de transporte</u>)</li>
         </ol>
       </div>
 
