@@ -399,9 +399,6 @@ Inês
         O pagamento dos teus produtos (<strong>${escapeHtml(formatEur(summary.subtotal))}</strong>) deve ser feito até <strong>${ORDER_PAYMENT_DEADLINE}</strong>, através deste <a href="${PAYMENT_LINK}">link</a>. Na descrição do pagamento indica o teu nome. O transporte é pago à parte, mais tarde.
       </p>
       ${body.notes?.trim() ? `<p style="margin:0 0 12px 0;">Se encomendaste vinhos nas Notas, enviamos-te o valor dos vinhos à parte.</p>` : ""}
-      <p style="margin:0 0 12px 0;">
-        Relembra-te que este serviço é comunitário e pessoal e está em teste.
-      </p>
       <p style="margin:0 0 16px 0;">
         O pagamento do transporte é feito apenas quando as encomendas chegarem a Copenhaga.
       </p>
