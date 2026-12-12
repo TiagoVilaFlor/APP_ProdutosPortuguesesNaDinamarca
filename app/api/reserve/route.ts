@@ -6,6 +6,7 @@ import {
   BOX_CAPACITY_LITERS,
   SHIPPING_EUR_PER_BOX,
   ORDER_PAYMENT_DEADLINE,
+  PAYMENT_LINK,
 } from "@/app/data/catalog";
 
 /* ================= TYPES ================= */
@@ -340,6 +341,9 @@ ${notesText}
 Resumo:
 ${textSummary}
 
+Pagamento dos produtos (${formatEur(summary.subtotal)}) até ${ORDER_PAYMENT_DEADLINE}: ${PAYMENT_LINK}
+Na descrição do pagamento indica o teu nome. O transporte é pago à parte, quando as encomendas chegarem a Copenhaga.
+
 Obrigado,
 Inês
 `;
@@ -392,7 +396,10 @@ Inês
 
       <h3 style="margin:0 0 8px 0; font-size:16px;">🧾 Próximos passos</h3>
       <p style="margin:0 0 12px 0;">
-        Entraremos em contacto contigo para procederes ao pagamento dos teus produtos, que deve ser feito até <strong>${ORDER_PAYMENT_DEADLINE}</strong>. Relembra-te que este serviço é comunitário e pessoal e está em teste.
+        O pagamento dos teus produtos (<strong>${escapeHtml(formatEur(summary.subtotal))}</strong>) deve ser feito até <strong>${ORDER_PAYMENT_DEADLINE}</strong>, através deste link: <a href="${PAYMENT_LINK}">${PAYMENT_LINK}</a>. Na descrição do pagamento indica o teu nome. O transporte é pago à parte, mais tarde.
+      </p>
+      <p style="margin:0 0 12px 0;">
+        Relembra-te que este serviço é comunitário e pessoal e está em teste.
       </p>
       <p style="margin:0 0 12px 0;">
         Após realizarmos as compras, organizamos os teus produtos na(s) caixa(s) de envio e confirmamos o valor final do transporte.
