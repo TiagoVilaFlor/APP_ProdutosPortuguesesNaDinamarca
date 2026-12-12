@@ -224,7 +224,7 @@ function toHtml(summary: ReturnType<typeof buildSummary>) {
         </tr>
         <tr>
           <td colspan="4" style="padding:12px;text-align:right;">Transporte (tbc)</td>
-          <td style="padding:12px;text-align:right;"><strong>${escapeHtml(formatEur(20))}</strong></td>
+          <td style="padding:12px;text-align:right;"><strong>${escapeHtml(formatEur(summary.transport))}</strong></td>
         </tr>
         <tr>
           <td colspan="4" style="padding:12px;text-align:right;"><strong>TOTAL ESTIMADO</strong></td>
