@@ -20,6 +20,7 @@ export type CatalogItem = {
 // Regras fixas (podes ajustar)
 export const BOX_CAPACITY_LITERS = 20;   // 20L por caixa
 export const SHIPPING_EUR_PER_BOX = 25;  // 25€ por caixa
+export const ORDER_PAYMENT_DEADLINE = "28 de dezembro"; // prazo de pagamento dos produtos da remessa atual (aparece no email de confirmação)
 
 export const formatEur = (value: number) =>
   new Intl.NumberFormat("pt-PT", { style: "currency", currency: "EUR" }).format(value);

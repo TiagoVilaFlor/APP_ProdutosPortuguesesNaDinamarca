@@ -5,6 +5,7 @@ import {
   formatEur,
   BOX_CAPACITY_LITERS,
   SHIPPING_EUR_PER_BOX,
+  ORDER_PAYMENT_DEADLINE,
 } from "@/app/data/catalog";
 
 /* ================= TYPES ================= */
@@ -391,7 +392,7 @@ Inês
 
       <h3 style="margin:0 0 8px 0; font-size:16px;">🧾 Próximos passos</h3>
       <p style="margin:0 0 12px 0;">
-        Quando tivermos confirmação do próximo transporte, entraremos em contacto contigo para procedermos ao pagamento dos teus produtos e à respetiva compra. Relembra-te que este serviço é comunitário e pessoal e está em teste.
+        Entraremos em contacto contigo para procederes ao pagamento dos teus produtos, que deve ser feito até <strong>${ORDER_PAYMENT_DEADLINE}</strong>. Relembra-te que este serviço é comunitário e pessoal e está em teste.
       </p>
       <p style="margin:0 0 12px 0;">
         Após realizarmos as compras, organizamos os teus produtos na(s) caixa(s) de envio e confirmamos o valor final do transporte.
@@ -400,7 +401,7 @@ Inês
         Nessa altura, enviamos também foto para que possas visualizar o espaço ocupado.
       </p>
       <p style="margin:0 0 16px 0;">
-        O pagamento do transporte será solicitado apenas após esta confirmação.<br />
+        O pagamento do transporte é feito apenas quando as encomendas chegarem a Copenhaga.
       </p>
 
       <hr style="border:none; border-top:1px solid #e5e5e5; margin:16px 0 20px 0;" />
