@@ -406,8 +406,11 @@ Inês
       <hr style="border:none; border-top:1px solid #e5e5e5; margin:16px 0 20px 0;" />
 
       <h3 style="margin:0 0 8px 0; font-size:16px;">🚚 Transporte</h3>
-      <p style="margin:0 0 16px 0;">
+      <p style="margin:0 0 8px 0;">
         Para minimizar o custo de envio, as encomendas são organizadas por caixa e otimizadas conforme o volume total.
+      </p>
+      <p style="margin:0 0 16px 0;">
+        Valor de referência: ${formatEur(SHIPPING_EUR_PER_BOX)} por caixa completa (½ caixa – ${formatEur(SHIPPING_EUR_PER_BOX / 2)}). O valor final é confirmado após o embalamento.
       </p>
     
       <hr style="border:none; border-top:1px solid #e5e5e5; margin:16px 0 20px 0;" />
