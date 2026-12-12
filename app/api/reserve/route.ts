@@ -396,7 +396,7 @@ Inês
 
       <h3 style="margin:0 0 8px 0; font-size:16px;">🧾 Próximos passos</h3>
       <p style="margin:0 0 12px 0;">
-        O pagamento dos teus produtos (<strong>${escapeHtml(formatEur(summary.subtotal))}</strong>) deve ser feito até <strong>${ORDER_PAYMENT_DEADLINE}</strong>, através deste link: <a href="${PAYMENT_LINK}">${PAYMENT_LINK}</a>. Na descrição do pagamento indica o teu nome. O transporte é pago à parte, mais tarde.
+        O pagamento dos teus produtos (<strong>${escapeHtml(formatEur(summary.subtotal))}</strong>) deve ser feito até <strong>${ORDER_PAYMENT_DEADLINE}</strong>, através deste <a href="${PAYMENT_LINK}">link</a>. Na descrição do pagamento indica o teu nome. O transporte é pago à parte, mais tarde.
       </p>
       <p style="margin:0 0 12px 0;">
         Relembra-te que este serviço é comunitário e pessoal e está em teste.
